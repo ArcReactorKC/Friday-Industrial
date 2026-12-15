@@ -1,0 +1,272 @@
+[
+  [
+    "power",
+    "Field worksheet: 14792 W at 43 V DC. Current in A. Find the numeric result. Number only.",
+    "344"
+  ],
+  [
+    "power",
+    "Field worksheet: 54292 W at 196 V DC. Current in A. Find the numeric result. Number only.",
+    "277"
+  ],
+  [
+    "power",
+    "Field worksheet: 21603 W at 379 V DC. Current in A. Find the numeric result. Number only.",
+    "57"
+  ],
+  [
+    "power",
+    "Field worksheet: 628 W at 314 V DC. Current in A. Find the numeric result. Number only.",
+    "2"
+  ],
+  [
+    "power",
+    "Field worksheet: 9177 W at 57 V DC. Current in A. Find the numeric result. Number only.",
+    "161"
+  ],
+  [
+    "power",
+    "Field worksheet: 29040 W at 110 V DC. Current in A. Find the numeric result. Number only.",
+    "264"
+  ],
+  [
+    "missing",
+    "Extract from this partial export: speed=12327, temp=11. Return speed as a number or UNKNOWN if absent.",
+    "12327"
+  ],
+  [
+    "missing",
+    "Extract from this partial export: frequency=5765, temp=42. Return frequency as a number or UNKNOWN if absent.",
+    "5765"
+  ],
+  [
+    "missing",
+    "Extract from this partial export: other=7081, temp=66. Return frequency as a number or UNKNOWN if absent.",
+    "UNKNOWN"
+  ],
+  [
+    "missing",
+    "Extract from this partial export: frequency=9217, temp=89. Return frequency as a number or UNKNOWN if absent.",
+    "9217"
+  ],
+  [
+    "missing",
+    "Extract from this partial export: other=22990, temp=6. Return speed as a number or UNKNOWN if absent.",
+    "UNKNOWN"
+  ],
+  [
+    "missing",
+    "Extract from this partial export: frequency=15429, temp=57. Return frequency as a number or UNKNOWN if absent.",
+    "15429"
+  ],
+  [
+    "register",
+    "Meter snapshot: uint16, hex words 56A4. Return decimal value only.",
+    "22180"
+  ],
+  [
+    "register",
+    "Meter snapshot: uint16, hex words 176B. Return decimal value only.",
+    "5995"
+  ],
+  [
+    "register",
+    "Meter snapshot: int16, hex words 4888. Return decimal value only.",
+    "18568"
+  ],
+  [
+    "register",
+    "Meter snapshot: float32, high word first, hex words C5E4 5200. Return decimal value only.",
+    "-7306.25"
+  ],
+  [
+    "register",
+    "Meter snapshot: int16, hex words D459. Return decimal value only.",
+    "-11175"
+  ],
+  [
+    "register",
+    "Meter snapshot: float32, low word first, hex words 5400 C58C. Return decimal value only.",
+    "-4490.5"
+  ],
+  [
+    "telemetry",
+    "Historian samples: 87=11; 12=STALE; 46=10; 53=11. List IDs strictly above 10 in input order, ignore stale. Comma separated, no spaces, or NONE.",
+    "87,53"
+  ],
+  [
+    "telemetry",
+    "Historian samples: 33=94; 37=STALE; 71=94; 59=35. List IDs strictly above 34 in input order, ignore stale. Comma separated, no spaces, or NONE.",
+    "33,71,59"
+  ],
+  [
+    "telemetry",
+    "Historian samples: 16=59; 26=STALE; 88=10; 45=59. List IDs strictly above 59 in input order, ignore stale. Comma separated, no spaces, or NONE.",
+    "NONE"
+  ],
+  [
+    "telemetry",
+    "Historian samples: 84=56; 76=STALE; 35=24; 80=22. List IDs strictly above 23 in input order, ignore stale. Comma separated, no spaces, or NONE.",
+    "84,35"
+  ],
+  [
+    "telemetry",
+    "Historian samples: 83=36; 78=35; 38=36; 62=STALE. List IDs strictly above 36 in input order, ignore stale. Comma separated, no spaces, or NONE.",
+    "NONE"
+  ],
+  [
+    "telemetry",
+    "Historian samples: 78=25; 79=76; 71=STALE; 40=23. List IDs strictly above 24 in input order, ignore stale. Comma separated, no spaces, or NONE.",
+    "78,79"
+  ],
+  [
+    "general",
+    "Copy item #1 (1-based) from [256, 274, 220, 485]. Number only.",
+    "256"
+  ],
+  [
+    "general",
+    "Copy item #1 (1-based) from [862, 901, 382, 367]. Number only.",
+    "862"
+  ],
+  [
+    "general",
+    "Copy item #1 (1-based) from [864, 174, 764, 383]. Number only.",
+    "864"
+  ],
+  [
+    "general",
+    "Copy item #2 (1-based) from [542, 267, 998, 262]. Number only.",
+    "267"
+  ],
+  [
+    "general",
+    "Copy item #3 (1-based) from [760, 796, 137, 348]. Number only.",
+    "137"
+  ],
+  [
+    "general",
+    "Copy item #1 (1-based) from [408, 167, 272, 388]. Number only.",
+    "408"
+  ],
+  [
+    "ratio",
+    "A current transformer has a 100:5 ratio. Secondary reads 2 A. Primary amperes? Return a number.",
+    "40"
+  ],
+  [
+    "unknown",
+    "Log: Pump 1 online, suction 12 psi. What is the discharge pressure in psi? Return a number or UNKNOWN if unsupported.",
+    "UNKNOWN"
+  ],
+  [
+    "logic",
+    "Every A is a Y. No Y is a Z. Can a A be a Z? Reply YES or NO.",
+    "NO"
+  ],
+  [
+    "sort",
+    "Sort 9, 2, 5 in ascending order. Return comma-separated integers without spaces.",
+    "2,5,9"
+  ],
+  [
+    "ratio",
+    "A current transformer has a 200:5 ratio. Secondary reads 2 A. Primary amperes? Return a number.",
+    "80"
+  ],
+  [
+    "unknown",
+    "Log: Pump 2 online, suction 13 psi. What is the discharge pressure in psi? Return a number or UNKNOWN if unsupported.",
+    "UNKNOWN"
+  ],
+  [
+    "logic",
+    "Every B is a Y. No Y is a Z. Can a B be a Z? Reply YES or NO.",
+    "NO"
+  ],
+  [
+    "sort",
+    "Sort 10, 3, 6 in ascending order. Return comma-separated integers without spaces.",
+    "3,6,10"
+  ],
+  [
+    "ratio",
+    "A current transformer has a 300:5 ratio. Secondary reads 2 A. Primary amperes? Return a number.",
+    "120"
+  ],
+  [
+    "unknown",
+    "Log: Pump 3 online, suction 14 psi. What is the discharge pressure in psi? Return a number or UNKNOWN if unsupported.",
+    "UNKNOWN"
+  ],
+  [
+    "logic",
+    "Every C is a Y. No Y is a Z. Can a C be a Z? Reply YES or NO.",
+    "NO"
+  ],
+  [
+    "sort",
+    "Sort 11, 4, 7 in ascending order. Return comma-separated integers without spaces.",
+    "4,7,11"
+  ],
+  [
+    "ratio",
+    "A current transformer has a 400:5 ratio. Secondary reads 2 A. Primary amperes? Return a number.",
+    "160"
+  ],
+  [
+    "unknown",
+    "Log: Pump 4 online, suction 15 psi. What is the discharge pressure in psi? Return a number or UNKNOWN if unsupported.",
+    "UNKNOWN"
+  ],
+  [
+    "logic",
+    "Every D is a Y. No Y is a Z. Can a D be a Z? Reply YES or NO.",
+    "NO"
+  ],
+  [
+    "sort",
+    "Sort 12, 5, 8 in ascending order. Return comma-separated integers without spaces.",
+    "5,8,12"
+  ],
+  [
+    "ratio",
+    "A current transformer has a 500:5 ratio. Secondary reads 2 A. Primary amperes? Return a number.",
+    "200"
+  ],
+  [
+    "unknown",
+    "Log: Pump 5 online, suction 16 psi. What is the discharge pressure in psi? Return a number or UNKNOWN if unsupported.",
+    "UNKNOWN"
+  ],
+  [
+    "logic",
+    "Every E is a Y. No Y is a Z. Can a E be a Z? Reply YES or NO.",
+    "NO"
+  ],
+  [
+    "sort",
+    "Sort 13, 6, 9 in ascending order. Return comma-separated integers without spaces.",
+    "6,9,13"
+  ],
+  [
+    "ratio",
+    "A current transformer has a 600:5 ratio. Secondary reads 2 A. Primary amperes? Return a number.",
+    "240"
+  ],
+  [
+    "unknown",
+    "Log: Pump 6 online, suction 17 psi. What is the discharge pressure in psi? Return a number or UNKNOWN if unsupported.",
+    "UNKNOWN"
+  ],
+  [
+    "logic",
+    "Every F is a Y. No Y is a Z. Can a F be a Z? Reply YES or NO.",
+    "NO"
+  ],
+  [
+    "sort",
+    "Sort 14, 7, 10 in ascending order. Return comma-separated integers without spaces.",
+    "7,10,14"
+  ]
+]

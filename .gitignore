@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.safetensors
+*.gguf
+.env*
+base/
+checkpoints/
+adapters/
+results/
+datasets/
+/trials.jsonl
+/cases.json

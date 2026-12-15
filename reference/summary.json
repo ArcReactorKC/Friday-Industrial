@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "general": 0,
+    "missing": 0,
+    "power": 0,
+    "register": 0,
+    "telemetry": 1
+  },
+  "finetuned": {
+    "general": 43,
+    "missing": 50,
+    "power": 27,
+    "register": 1,
+    "telemetry": 42
+  },
+  "steps": 250,
+  "examples": 4000,
+  "peak_MiB": 4181,
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+}
